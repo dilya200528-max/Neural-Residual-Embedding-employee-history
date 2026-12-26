@@ -1,0 +1,84 @@
+{
+  "model_path": "models\\neural_network_real_data\\v5_employee_history.onnx",
+  "opset": 17,
+  "max_absolute_error": 2.2351741790771484e-07,
+  "equivalence_threshold": 0.001,
+  "equivalence_passed": true,
+  "dynamic_batch_checks": [
+    {
+      "batch_size": 1,
+      "output_shape": [
+        1,
+        1
+      ],
+      "max_absolute_error": 1.3969838619232178e-08,
+      "passed": true
+    },
+    {
+      "batch_size": 2,
+      "output_shape": [
+        2,
+        1
+      ],
+      "max_absolute_error": 5.960464477539063e-08,
+      "passed": true
+    },
+    {
+      "batch_size": 8,
+      "output_shape": [
+        8,
+        1
+      ],
+      "max_absolute_error": 5.960464477539063e-08,
+      "passed": true
+    },
+    {
+      "batch_size": 16,
+      "output_shape": [
+        16,
+        1
+      ],
+      "max_absolute_error": 7.152557373046875e-07,
+      "passed": true
+    },
+    {
+      "batch_size": 32,
+      "output_shape": [
+        32,
+        1
+      ],
+      "max_absolute_error": 1.564621925354004e-07,
+      "passed": true
+    },
+    {
+      "batch_size": 128,
+      "output_shape": [
+        128,
+        1
+      ],
+      "max_absolute_error": 8.344650268554688e-07,
+      "passed": true
+    }
+  ],
+  "providers_available": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "cpu_latency": {
+    "warmup_runs": 50,
+    "measured_runs": 1000,
+    "p50_ms_per_batch": 0.10790000669658184,
+    "p95_ms_per_batch": 0.13466508826240892,
+    "p99_ms_per_batch": 0.1966539828572421
+  },
+  "gpu_status": "not_available",
+  "gpu_latency": null,
+  "model_size_bytes": 766804,
+  "quantized": false,
+  "parameter_count": 187829,
+  "metadata_path": "models\\neural_network_real_data\\model_metadata.json",
+  "torch_version": "2.16.0+cpu",
+  "onnx_version": "1.24.0",
+  "onnxruntime_version": "1.32.0",
+  "python_version": "3.12.10"
+}
